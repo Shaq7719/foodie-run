@@ -9,12 +9,12 @@
  */
 const FOODIE_RUN_CONFIG = {
     // Direct Google Form link for registration
-    REGISTRATION_URL: "https://forms.gle/WTjtDWaDEmkFmA9m6",
-    API_ENDPOINT: "https://forms.gle/WTjtDWaDEmkFmA9m6",
+    REGISTRATION_URL: "https://forms.gle/3xo3kGhm9XU5Y89M7",
+    API_ENDPOINT: "https://forms.gle/3xo3kGhm9XU5Y89M7",
     
     // Key Event Milestones
     EVENT_DATE: "2026-12-12T07:30:00+08:00",
-    REG_DEADLINE: "2026-11-30T23:59:59+08:00",
+    REG_DEADLINE: "2026-11-29T23:59:59+08:00",
     EARLY_BIRD_DEADLINE: "2026-11-17T23:59:59+08:00"
 };
 
