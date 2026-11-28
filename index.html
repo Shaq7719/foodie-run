@@ -175,14 +175,18 @@
 
             <!-- Pricing Highlights in Hero -->
             <div class="hero-price-summary animate-on-scroll">
-                <div class="h-price-badge" id="heroPkgABadge">
+                <div class="h-price-badge" style="opacity:0.6;">
                     <span class="hp-pkg">Pakej A (Dengan Jersey)</span>
-                    <span class="hp-amt" id="heroPkgAAmt">Early Bird: <strong>RM 35</strong> <small>(Biasa: RM45)</small></span>
-                    <span class="hp-eb-timer" id="heroEbTimer">⚡ Early Bird Tamat: <span id="heroEbCountdown">--h --j --m --s</span></span>
+                    <span class="hp-amt" style="color:#fca5a5;"><strong>🚫 SOLD OUT</strong> <small>(RM 45)</small></span>
                 </div>
-                <div class="h-price-badge">
+                <div class="h-price-badge" style="opacity:0.6;">
                     <span class="hp-pkg">Pakej B (Tanpa Jersey)</span>
-                    <span class="hp-amt">Harga Biasa: <strong>RM 30</strong></span>
+                    <span class="hp-amt" style="color:#fca5a5;"><strong>🚫 SOLD OUT</strong> <small>(RM 30)</small></span>
+                </div>
+                <div class="h-price-badge" style="border: 2px solid #43b89c; background: rgba(67, 184, 156, 0.22);">
+                    <span class="hp-pkg">🌟 Pakej C (Bib + E-Cert)</span>
+                    <span class="hp-amt">Harga: <strong>RM 10</strong></span>
+                    <span class="hp-eb-timer" style="background: rgba(67, 184, 156, 0.35); border-color: #43b89c; color: #fff;">✅ Hanya Pakej C Masih Tersedia!</span>
                 </div>
             </div>
 
@@ -216,14 +220,19 @@
                 <span class="stat-label">Larian Santai (Fun Run)</span>
             </div>
             <div class="stat-divider">👕</div>
-            <div class="stat-item">
-                <span class="stat-number" id="tickerPkgAPrice" data-target="35">0</span><span class="stat-suffix"> RM</span>
-                <span class="stat-label" id="tickerPkgALabel">Pakej A (Early Bird)</span>
+            <div class="stat-item" style="opacity:0.65;">
+                <span class="stat-number" data-target="45">0</span><span class="stat-suffix"> RM</span>
+                <span class="stat-label">Pakej A (Sold Out)</span>
             </div>
             <div class="stat-divider">🏅</div>
-            <div class="stat-item">
+            <div class="stat-item" style="opacity:0.65;">
                 <span class="stat-number" data-target="30">0</span><span class="stat-suffix"> RM</span>
-                <span class="stat-label">Pakej B (Tanpa Jersey)</span>
+                <span class="stat-label">Pakej B (Sold Out)</span>
+            </div>
+            <div class="stat-divider">🌟</div>
+            <div class="stat-item">
+                <span class="stat-number" data-target="10">0</span><span class="stat-suffix"> RM</span>
+                <span class="stat-label">Pakej C (Tersedia!)</span>
             </div>
             <div class="stat-divider">🍜</div>
             <div class="stat-item stat-food-box">
@@ -621,32 +630,32 @@
                     <div class="cp-card">
                         <div class="cp-num">1</div>
                         <div class="cp-content">
-                            <h4>🍎 CP1: BUAH · SDEC</h4>
-                            <p><strong>Lokasi: SDEC</strong> — Buah-buahan segar berkhasiat untuk tenaga permulaan.</p>
+                            <h4>📍 CP1: SDEC</h4>
+                            <p>Checkpoint 1 di kawasan SDEC.</p>
                         </div>
                     </div>
 
                     <div class="cp-card">
                         <div class="cp-num">2</div>
                         <div class="cp-content">
-                            <h4>🍝 CP2: MI GORENG · FKP</h4>
-                            <p><strong>Lokasi: FKP</strong> — Mi goreng panas dan lazat untuk mengisi perut runner bertenaga!</p>
+                            <h4>📍 CP2: FKP</h4>
+                            <p>Checkpoint 2 di kawasan FKP.</p>
                         </div>
                     </div>
 
                     <div class="cp-card">
                         <div class="cp-num">3</div>
                         <div class="cp-content">
-                            <h4>🥟 CP3: CURRY PUFF · FPQS</h4>
-                            <p><strong>Lokasi: FPQS</strong> — Karipap panas rangup berinti kentang &amp; rempah kari harum.</p>
+                            <h4>📍 CP3: FPQS</h4>
+                            <p>Checkpoint 3 di kawasan FPQS.</p>
                         </div>
                     </div>
 
                     <div class="cp-card">
                         <div class="cp-num">4</div>
                         <div class="cp-content">
-                            <h4>🥟 CP4: DIM SUM · Parking Kereta Padang C</h4>
-                            <p><strong>Lokasi: Parking Kereta Padang C</strong> — Dim sum kukus panas untuk tenaga tambahan.</p>
+                            <h4>📍 CP4: Parking Kereta Padang C</h4>
+                            <p>Checkpoint 4 di kawasan Parking Kereta Padang C.</p>
                         </div>
                     </div>
 
@@ -661,16 +670,16 @@
                     <div class="cp-card">
                         <div class="cp-num">5</div>
                         <div class="cp-content">
-                            <h4>☕ CP5: TEH O · USIM Depan DTC</h4>
-                            <p><strong>Lokasi: USIM Depan DTC</strong> — Secawan Teh O panas menyegarkan berdekatan Dewan Tuanku Canselor.</p>
+                            <h4>📍 CP5: USIM Depan DTC</h4>
+                            <p>Checkpoint 5 di USIM hadapan Dewan Tuanku Canselor (DTC).</p>
                         </div>
                     </div>
 
                     <div class="cp-card">
                         <div class="cp-num">6</div>
                         <div class="cp-content">
-                            <h4>🥞 CP6: TERIK APAM BALIK · KK1 Blok D</h4>
-                            <p><strong>Lokasi: KK1 Blok D</strong> — Apam balik gebu manis dengan taburan kacang &amp; jagung rangup.</p>
+                            <h4>📍 CP6: KK1 Blok D</h4>
+                            <p>Checkpoint 6 di Kolej Kediaman 1 (KK1) Blok D.</p>
                         </div>
                     </div>
 
@@ -685,8 +694,8 @@
                     <div class="cp-card highlight-cp">
                         <div class="cp-num last">7</div>
                         <div class="cp-content">
-                            <h4>🍛 CP7: NASI LEMAK · Parkir FPBU</h4>
-                            <p><strong>Lokasi: Parkir FPBU</strong> — Hidangan kemuncak Nasi Lemak wangi berlauk sambal dan telur rebus sebelum tamat di FPBU!</p>
+                            <h4>🏁 CP7: Parkir FPBU</h4>
+                            <p>Checkpoint 7 terakhir di Parkir FPBU sebelum tamat di garisan penamat FPBU.</p>
                         </div>
                     </div>
                 </div>
