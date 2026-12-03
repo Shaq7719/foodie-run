@@ -120,6 +120,11 @@
                     <span class="detail-icon">📍</span>
                     <span class="detail-text">Dewan Utama FPBU, USIM</span>
                 </div>
+                <div class="hero-divider"></div>
+                <div class="hero-detail">
+                    <span class="detail-icon">🎒</span>
+                    <span class="detail-text">Race-Kit Collection: Depan Dewan Utama, FPBU, USIM</span>
+                </div>
             </div>
 
             <!-- Event Highlights Badges -->
@@ -156,37 +161,30 @@
                 </div>
             </div>
 
-            <!-- Registration Deadline Notice -->
-            <div class="reg-deadline animate-on-scroll">
+            <!-- Registration Closed Notice -->
+            <div class="reg-deadline animate-on-scroll" style="border-color: rgba(239, 68, 68, 0.6); background: rgba(185, 28, 28, 0.25);">
                 <div class="reg-deadline-inner">
-                    <span class="reg-icon">🔥</span>
+                    <span class="reg-icon">🔒</span>
                     <div class="reg-text">
-                        <span class="reg-label">Pendaftaran Ditutup</span>
-                        <span class="reg-date">29 November 2026 · 11:59 PM</span>
-                    </div>
-                    <div class="reg-countdown" id="regCountdown">
-                        <span id="regDays">00</span>h
-                        <span id="regHours">00</span>j
-                        <span id="regMinutes">00</span>m
-                        <span id="regSeconds">00</span>s
+                        <span class="reg-label" style="color: #fecaca;">REGISTRATION CLOSED</span>
+                        <span class="reg-date">Pendaftaran Telah Ditutup · 29 November 2026</span>
                     </div>
                 </div>
             </div>
 
             <!-- Pricing Highlights in Hero -->
             <div class="hero-price-summary animate-on-scroll">
-                <div class="h-price-badge" style="opacity:0.6;">
+                <div class="h-price-badge">
                     <span class="hp-pkg">Pakej A (Dengan Jersey)</span>
-                    <span class="hp-amt" style="color:#fca5a5;"><strong>🚫 SOLD OUT</strong> <small>(RM 45)</small></span>
+                    <span class="hp-amt">Harga Biasa: <strong>RM 45</strong></span>
                 </div>
-                <div class="h-price-badge" style="opacity:0.6;">
+                <div class="h-price-badge">
                     <span class="hp-pkg">Pakej B (Tanpa Jersey)</span>
-                    <span class="hp-amt" style="color:#fca5a5;"><strong>🚫 SOLD OUT</strong> <small>(RM 30)</small></span>
+                    <span class="hp-amt">Harga Biasa: <strong>RM 30</strong></span>
                 </div>
-                <div class="h-price-badge" style="border: 2px solid #43b89c; background: rgba(67, 184, 156, 0.22);">
-                    <span class="hp-pkg">🌟 Pakej C (Bib + E-Cert)</span>
-                    <span class="hp-amt">Harga: <strong>RM 10</strong></span>
-                    <span class="hp-eb-timer" style="background: rgba(67, 184, 156, 0.35); border-color: #43b89c; color: #fff;">✅ Hanya Pakej C Masih Tersedia!</span>
+                <div class="h-price-badge">
+                    <span class="hp-pkg">Pakej C (Bib + E-Cert)</span>
+                    <span class="hp-amt">Harga Biasa: <strong>RM 10</strong></span>
                 </div>
             </div>
 
@@ -220,19 +218,19 @@
                 <span class="stat-label">Larian Santai (Fun Run)</span>
             </div>
             <div class="stat-divider">👕</div>
-            <div class="stat-item" style="opacity:0.65;">
+            <div class="stat-item">
                 <span class="stat-number" data-target="45">0</span><span class="stat-suffix"> RM</span>
-                <span class="stat-label">Pakej A (Sold Out)</span>
+                <span class="stat-label">Pakej A (Dengan Jersey)</span>
             </div>
             <div class="stat-divider">🏅</div>
-            <div class="stat-item" style="opacity:0.65;">
+            <div class="stat-item">
                 <span class="stat-number" data-target="30">0</span><span class="stat-suffix"> RM</span>
-                <span class="stat-label">Pakej B (Sold Out)</span>
+                <span class="stat-label">Pakej B (Tanpa Jersey)</span>
             </div>
             <div class="stat-divider">🌟</div>
             <div class="stat-item">
                 <span class="stat-number" data-target="10">0</span><span class="stat-suffix"> RM</span>
-                <span class="stat-label">Pakej C (Tersedia!)</span>
+                <span class="stat-label">Pakej C (Bib + E-Cert)</span>
             </div>
             <div class="stat-divider">🍜</div>
             <div class="stat-item stat-food-box">
@@ -316,14 +314,13 @@
                 <span class="section-tag">Pilihan Pakej Penyertaan</span>
                 <h2 class="section-title">Pakej & <span class="highlight">Yuran Pendaftaran</span></h2>
                 <div class="section-divider"><span>🎁</span></div>
-                <p class="section-subtitle">Pilih pakej yang sesuai untuk anda! <strong>⚠️ Pakej A &amp; Pakej B telah SOLD OUT.</strong> Pakej C masih tersedia!</p>
+                <p class="section-subtitle">Pilih pakej yang sesuai untuk anda: Pakej A (Lengkap dengan Jersey), Pakej B (Tanpa Jersey) atau Pakej C (Bib + E-Certificate)!</p>
             </div>
 
-            <!-- Two Package Comparison Grid -->
+            <!-- Package Comparison Grid -->
             <div class="packages-two-col">
-                <!-- PAKEJ A (With Jersey) - SOLD OUT -->
-                <div class="package-card featured animate-on-scroll" style="--delay: 0.1s; opacity: 0.72; pointer-events: none; position: relative;">
-                    <div class="sold-out-banner">🚫 SOLD OUT</div>
+                <!-- PAKEJ A (With Jersey) -->
+                <div class="package-card featured animate-on-scroll" style="--delay: 0.1s">
                     <div class="package-popular-tag">⭐ PALING POPULAR · PAKEJ LENGKAP</div>
                     <div class="package-head">
                         <span class="package-subtitle">Kategori 5KM</span>
@@ -431,9 +428,8 @@
                     </div>
                 </div>
 
-                <!-- PAKEJ B (Without Jersey) - SOLD OUT -->
-                <div class="package-card animate-on-scroll" style="--delay: 0.2s; opacity: 0.72; pointer-events: none; position: relative;">
-                    <div class="sold-out-banner">🚫 SOLD OUT</div>
+                <!-- PAKEJ B (Without Jersey) -->
+                <div class="package-card animate-on-scroll" style="--delay: 0.2s">
                     <div class="package-badge-b">💡 PILIHAN EKONOMI</div>
                     <div class="package-head">
                         <span class="package-subtitle">Kategori 5KM</span>
@@ -575,15 +571,13 @@
 
             <!-- Poster Showcase Carousel/Grid for Packages -->
             <div class="package-posters-row animate-on-scroll" style="--delay: 0.3s">
-                <div class="pkg-poster-item" style="position:relative;">
+                <div class="pkg-poster-item">
                     <h4>Poster Rasmi: Pakej A (Dengan Jersey)</h4>
-                    <img src="images/package-a.jpg" alt="Poster Pakej A Foodie Run 2.0" class="package-poster-img" loading="lazy" style="filter:grayscale(40%);">
-                    <div class="poster-soldout-badge">🚫 SOLD OUT</div>
+                    <img src="images/package-a.jpg" alt="Poster Pakej A Foodie Run 2.0" class="package-poster-img" loading="lazy">
                 </div>
-                <div class="pkg-poster-item" style="position:relative;">
+                <div class="pkg-poster-item">
                     <h4>Poster Rasmi: Pakej B (Tanpa Jersey)</h4>
-                    <img src="images/package-b.jpg" alt="Poster Pakej B Foodie Run 2.0" class="package-poster-img" loading="lazy" style="filter:grayscale(40%);">
-                    <div class="poster-soldout-badge">🚫 SOLD OUT</div>
+                    <img src="images/package-b.jpg" alt="Poster Pakej B Foodie Run 2.0" class="package-poster-img" loading="lazy">
                 </div>
                 <div class="pkg-poster-item">
                     <h4>Poster Rasmi: Pakej C (Bib + E-Cert)</h4>
@@ -915,19 +909,19 @@
                 </div>
 
                 <div class="register-price-display">
-                    <div class="register-price-card" style="opacity:0.6; position:relative;">
+                    <div class="register-price-card">
                         <div class="rpc-badge">🔥 PAKEJ A (DENGAN JERSEY)</div>
-                        <div class="rpc-label" style="color:#dc2626; font-weight:700;">🚫 SOLD OUT</div>
+                        <div class="rpc-label">Harga Biasa</div>
                         <div class="rpc-price">RM 45</div>
                     </div>
-                    <div class="register-price-card" style="opacity:0.6; position:relative;">
+                    <div class="register-price-card">
                         <div class="rpc-badge b-badge">💡 PAKEJ B (TANPA JERSEY)</div>
-                        <div class="rpc-label" style="color:#dc2626; font-weight:700;">🚫 SOLD OUT</div>
+                        <div class="rpc-label">Harga Biasa</div>
                         <div class="rpc-price">RM 30</div>
                     </div>
                     <div class="register-price-card early">
                         <div class="rpc-badge" style="background:linear-gradient(135deg,#43b89c,#2563eb);">🌟 PAKEJ C (BIB + E-CERT)</div>
-                        <div class="rpc-label">Masih Ada Slot!</div>
+                        <div class="rpc-label">Harga Biasa</div>
                         <div class="rpc-price">RM 10</div>
                     </div>
                 </div>
@@ -946,7 +940,7 @@
                         <span class="btn-register-icon">📝</span>
                         <span>
                             <strong>Buka Borang Pendaftaran Rasmi (Google Form)</strong>
-                            <small>Daftar Pakej C (RM10) · Pakej A &amp; B Sold Out · Direct forms.gle</small>
+                            <small>Pakej A (RM45), Pakej B (RM30) atau Pakej C (RM10) · Direct forms.gle</small>
                         </span>
                     </a>
                 </div>
